@@ -3,7 +3,7 @@
 
 **Project:** Apex Financial Automation Demo  
 **Business:** Apex Maintenance & Repairs (Pty) Ltd.  
-**Developer:** Cindy Swigelaar  
+**Implementation:** Cindy Swigelaar  
 **Status:** Implemented and published  
 **Currency:** South African Rand (ZAR)
 
@@ -13,7 +13,7 @@
 
 ## 1. Project Overview
 
-Project B demonstrates how accounting data from Xero can be transformed into automated financial reporting, AI-generated management commentary and visual financial dashboards.
+This project demonstrates how accounting data from Xero can be transformed into automated financial reporting, AI-generated management commentary and visual financial dashboards.
 
 The solution integrates accounting software, cloud-based workflow automation, API connections, JavaScript data processing, artificial intelligence, chart generation and business communication platforms.
 
