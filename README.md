@@ -6,6 +6,7 @@
 **Developer:** Cindy Swigelaar  
 **Status:** Implemented and published  
 **Currency:** South African Rand (ZAR)
+**See screenshots further down repositry**
 
 ---
 
@@ -646,7 +647,7 @@ The Xero screenshots show the demonstration accounting records used as the sourc
 
 **Customer invoices**
 
-![Xero Customer Invoices](xero%20invoices.png)
+![Xero Customer Invoices](xero%20invoices%20.png)
 
 **Supplier bills**
 
@@ -845,7 +846,7 @@ The system should flag exceptions for review rather than independently certify t
 
 ## 16. Project Summary
 
-Project B demonstrates how accounting information can be transformed into automated financial intelligence and distributed through connected business applications.
+This project demonstrates how accounting information can be transformed into automated financial intelligence and distributed through connected business applications.
 
 **Xero** supplies the financial data.
 
