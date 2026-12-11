@@ -7,7 +7,7 @@
 **Status:** Implemented and published  
 **Currency:** South African Rand (ZAR)
 
-**See screenshots further down repositry**
+**See screenshots further down repository**
 
 ---
 
