@@ -1,5 +1,5 @@
 
-# Project B – Xero Accounting Automation & AI Financial Intelligence
+# Xero Accounting Automation & AI Financial Intelligence
 
 **Project:** Apex Financial Automation Demo  
 **Business:** Apex Maintenance & Repairs (Pty) Ltd.  
